@@ -7,8 +7,9 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 - ### [Licencias](#Licencias)
 - ### [Imágenes](#Imagenes)
 
-## CV
 ***
+## CV
+
 ### Datos Personales
 Nombre: Pablo Esteban Camuendo Carlosama
 
@@ -28,8 +29,9 @@ Nombre: Pablo Esteban Camuendo Carlosama
 ### Experiencia laboral
 - Depende el sector
 
-
+***
 ## Equipo
+
 ### Componentes del ordenador
 un ordenador de mesa con:
 - placa madre [MSI MPG B550 GAMING PLUS ](https://www.pccomponentes.com/msi-mpg-b550-gaming-plus)
@@ -40,16 +42,32 @@ un ordenador de mesa con:
 - mas cositas
 
 ### Periféricos extra
-
+***
 ## Enlaces
 
+-- *ÑEÑEÑEÑE*
+
+-- *ÑEÑEÑEÑE*
+
+-- *ÑEÑEÑEÑE*
+
+***
 ## Licencias
+
+-- *ÑEÑEÑEÑE*
+
+-- *ÑEÑEÑEÑE*
+
+-- *ÑEÑEÑEÑE*
+
+***
 
 ## Imagenes
 ![](https://avatars.githubusercontent.com/u/123627947?v=4)
 
+***
 ## Especificaciones
-
+***
 - **Portada o cabecera general** (para saber en qué lugar de la wiki estamos)
 - **Índice de contenido**: Enlaces a las diferentes secciones de la página principal
 - **Breve CV sobre ti** (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
