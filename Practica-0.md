@@ -5,7 +5,7 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 - ### [Equipo utilizado](#Equipo)
 - ### [Enlaces](#Enlaces)
 - ### [Licencias](#Licencias)
-- ### [Imágenes](#Imágenes)
+- ### [Imágenes](#Imagenes)
 
 ## CV
 ***
