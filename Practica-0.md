@@ -45,7 +45,7 @@ un ordenador de mesa con:
 
 ## Licencias
 
-## Imágenes
+## Imagenes
 ![](https://avatars.githubusercontent.com/u/123627947?v=4)
 
 ## Especificaciones
