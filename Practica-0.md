@@ -1,11 +1,11 @@
-En esta pagina se desarrollara la Practica 0 que contara con las siguientes [especificaciones](##Especificaciones)
+En esta pagina se desarrollara la Practica 0 que contara con las siguientes [especificaciones](#Especificaciones)
 
 ## Contenido
-- ### [CV sobre mi](##CV)
-- ### [Equipo utilizado](##Equipo)
-- ### [Enlaces](##Enlaces)
-- ### [Licencias](##Licencias)
-- ### [Imágenes](##Imágenes)
+- ### [CV sobre mi](#CV)
+- ### [Equipo utilizado](#Equipo)
+- ### [Enlaces](#Enlaces)
+- ### [Licencias](#Licencias)
+- ### [Imágenes](#Imágenes)
 
 ## CV
 ***
