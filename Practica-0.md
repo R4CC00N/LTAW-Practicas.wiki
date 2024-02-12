@@ -65,6 +65,8 @@ un ordenador de mesa con:
 ## Imagenes
 ![](https://avatars.githubusercontent.com/u/123627947?v=4)
 
+![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/mapache.gif)
+
 ***
 ## Especificaciones
 ***
