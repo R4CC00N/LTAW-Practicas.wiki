@@ -19,7 +19,6 @@ Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Pra
 |  ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/correo.png)    |  R4C00N@elmundo.es  |
 | --- | --- |
 |  ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/planeta.png)   |  [WIKI-RACCOON](https://github.com/R4CC00N/LTAW-Practicas/wiki)  |
-| --- | --- |
 |  ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/telefono.png)  |  777-444-3210  |
 
 
