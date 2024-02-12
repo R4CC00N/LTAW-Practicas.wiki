@@ -11,9 +11,13 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 ## CV
 
 ### Datos Personales
-Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/Foto_perfil.jpeg)
+Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/work_cv.jpg)
+
+![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/idiomas.png)
 
 ### RRSS
+
+![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/PROGRAMAS.png)
 
 ### Educación
 - Titulo en programación y animación de entornos en 3D
@@ -29,6 +33,8 @@ Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Pra
 ### Experiencia laboral
 - Depende el sector
 
+### Desarollo laboral
+![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/grafica.png)
 ***
 ## Equipo
 
@@ -65,7 +71,7 @@ un ordenador de mesa con:
 ## Imagenes
 ![](https://avatars.githubusercontent.com/u/123627947?v=4)
 
-![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/mapache.gif)
+![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/mapache.gif)
 
 ***
 ## Especificaciones
