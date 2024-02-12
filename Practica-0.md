@@ -1,7 +1,7 @@
 En esta pagina se desarrollara la Practica 0 que contara con las siguientes [especificaciones](#Especificaciones)
 
 ## Contenido
-- ### [CV sobre mi](#CV)
+- #### [CV sobre mi](#CV)
 - ### [Equipo utilizado](#Equipo)
 - ### [Enlaces](#Enlaces)
 - ### [Licencias](#Licencias)
