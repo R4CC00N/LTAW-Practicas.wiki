@@ -2,10 +2,10 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 
 ## Contenido
 - #### [CV sobre mi](#CV)
-- ### [Equipo utilizado](#Equipo)
-- ### [Enlaces](#Enlaces)
-- ### [Licencias](#Licencias)
-- ### [Imágenes](#Imagenes)
+- #### [Equipo utilizado](#Equipo)
+- #### [Enlaces](#Enlaces)
+- #### [Licencias](#Licencias)
+- #### [Imágenes](#Imagenes)
 
 ***
 ## CV
