@@ -11,7 +11,7 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 ## CV
 
 ### Datos Personales
-Nombre: Pablo Esteban Camuendo Carlosama
+Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/Foto_perfil.jpeg)
 
 ### RRSS
 
