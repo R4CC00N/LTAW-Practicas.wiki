@@ -18,6 +18,7 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/work_cv.jpg)
 
 |![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/idiomas.png) | ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/PROGRAMAS.png)|
+| --- | --- |
 
 ### Contactos
 |  ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/correo.png)    |  R4C00N@elmundo.es  |
