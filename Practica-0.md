@@ -36,7 +36,9 @@ Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Pra
 - diseñador
 
 ### Experiencia laboral
-- Depende el sector
+- Diseñador 3D indie
+- Desarrollador de aplicaciones web
+- Diseñador de entornos 2D y 3D
 
 ### Desarollo laboral
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/grafica.png)
@@ -45,31 +47,33 @@ Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Pra
 
 ### Componentes del ordenador
 un ordenador de mesa con:
-- placa madre [MSI MPG B550 GAMING PLUS ](https://www.pccomponentes.com/msi-mpg-b550-gaming-plus)
-- mas cositas
-- mas cositas
-- mas cositas
-- mas cositas
-- mas cositas
+- Placa madre [MSI MPG B550 GAMING PLUS ](https://www.pccomponentes.com/msi-mpg-b550-gaming-plus)
+- Memoria Ram [Kingston FURY Beast DDR4 3200 MHz 16GB 2x8GB CL16](https://www.pccomponentes.com/kingston-fury-beast-ddr4-3200-mhz-16gb-2x8gb-cl16)
+- Procesador [AMD Ryzen 5 5600G 4.40GHz](https://www.pccomponentes.com/amd-ryzen-5-5600g-440ghz)
+- Tarjeta Gráfica [XFX SPEEDSTER SWFT210 AMD Radeon RX 7600 Core Gaming 8GB GDDR6](https://www.pccomponentes.com/xfx-speedster-swft210-amd-radeon-rx-7600-core-gaming-8gb-gddr6)
+- Disco Duro [Kioxia Exceria G2 Unidad SSD 1TB NVMe M.2 2280](https://www.pccomponentes.com/kioxia-exceria-g2-unidad-ssd-1tb-nvme-m2-2280)
 
 ### Periféricos extra
+- Monitor [Keep Out XGM22P 21.5" LED FullHD](https://www.pccomponentes.com/keep-out-xgm22p-215-led-fullhd)
+
+### Componentes del ordenador
+- Sistema Operativo: Linux y Windows
+
 ***
 ## Enlaces
 
--- *ÑEÑEÑEÑE*
+- Diseñador 3D
+ -- [https://sketchfab.com/EstebanKaio](https://sketchfab.com/EstebanKaio)
+- Artista grafico
+ -- [https://www.instagram.com/estebankaio/](https://www.instagram.com/estebankaio/)
+- Programador y Desarollador
+ -- [https://github.com/R4CC00N](https://github.com/R4CC00N)
 
--- *ÑEÑEÑEÑE*
-
--- *ÑEÑEÑEÑE*
 
 ***
 ## Licencias
 
--- *ÑEÑEÑEÑE*
-
--- *ÑEÑEÑEÑE*
-
--- *ÑEÑEÑEÑE*
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
 ***
 
