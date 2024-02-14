@@ -4,14 +4,15 @@ En esta pagina se desarrollara la Practica 0 que contara con las siguientes [esp
 - #### [CV sobre mi](#CV)
 - #### [Equipo utilizado](#Equipo)
 - #### [Enlaces](#Enlaces)
-- #### [Licencias](#Licencias)
+- #### [Licencias](##Licencias)
 - #### [Imágenes](#Imagenes)
 
 ***
 ## CV
 
 ### Datos Personales
-Nombre: Pablo Esteban Camuendo Carlosama ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/work_cv.jpg)
+Nombre: Pablo Esteban Camuendo Carlosama 
+![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/work_cv.jpg)
 
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P0/imagenes_wiki/idiomas.png)
 
@@ -71,6 +72,7 @@ un ordenador de mesa con:
 
 
 ***
+
 ## Licencias
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
