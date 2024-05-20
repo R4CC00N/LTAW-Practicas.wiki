@@ -40,7 +40,7 @@ Las mejoras estéticas se mantendrán en la siguiente practica y es posible que 
 
 ### Mejoras Back-End
 
-   * se añadió la puerta de entrada con "/ls".
+   * se añadió la puerta de entrada trasera con la direccion "/ls".
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P1/wiki/lsDir.gif)
    * se uso un diccionario para el tipo de archivo que se solicita.
 
@@ -58,3 +58,9 @@ Las mejoras estéticas se mantendrán en la siguiente practica y es posible que 
 
 ```
 ## Manual de usuario.
+
+1.- Instalación de Node.js
+2.- Descargar archivos de P1 del repositorio 
+3.- Abrir el terminal y localizar el lugar donde se ha descargado el archivo P1
+4.- Ejecutar la tienda con el comando ``` node tienda.js ```
+5.- Conectarse al servidor de la tienda con la IP del ordenador servidor y el puerto en la URL de la siguiente forma ``` http://localhost:9090```
