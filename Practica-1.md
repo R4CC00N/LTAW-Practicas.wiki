@@ -43,3 +43,5 @@ Las mejoras estéticas se mantendrán en la siguiente practica y es posible que 
    * se añadió la puerta de entrada con "/ls".
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P1/wiki/lsDir.gif)
    * se uso un diccionario para el tipo de archivo que se solicita.
+
+## Manual de usuario.
