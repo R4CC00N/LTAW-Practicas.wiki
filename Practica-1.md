@@ -44,4 +44,17 @@ Las mejoras estéticas se mantendrán en la siguiente practica y es posible que 
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P1/wiki/lsDir.gif)
    * se uso un diccionario para el tipo de archivo que se solicita.
 
+``` javascript
+   //Tipos de archivo
+  const tipo = {
+    "html" : "text/html",
+    "jpeg" : "image/jpeg",
+    "jpg" : "image/jpg",
+    "png" : "image/png",
+    "PNG" : "image/PNG",
+    "ico" : "image/ico",
+    "css" : "text/css",
+  };
+
+```
 ## Manual de usuario.
