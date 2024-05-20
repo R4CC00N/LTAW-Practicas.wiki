@@ -12,6 +12,7 @@ La practica consistirá en realizar una aplicación de Chat Web en donde el serv
 * Comunicación General y Privada, esta ultima entre solo 2 clientes para que no se vea reflejado para todos.
 * Un comando extra llamado ```/info``` para ver desde que sistema y arquitectura estas conectado.
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P3/wiki/extraInfo.gif)
+* sonido en el mensaje
 
 ## Manual de usuario 
 
