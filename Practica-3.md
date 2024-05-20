@@ -130,7 +130,8 @@ En este caso dependera del tipo de mensaje que usemos, ya que si comienza con "/
         }
   });
 ```
-    * specialCommand()
+
+* specialCommand()
 
 dependiendo del mensaje que tenga tras el "/" ejecutara un mensaje u otro.
 
@@ -175,3 +176,32 @@ function specialCommand(comand, socket , nameClient ,idClient){
   }
 
 ```
+
+* Para visualizar los mensajes de los usuarios usamos la funcion ```MostrarConsola()```
+
+
+``` javascript
+//-- Funcion para mostrar mensajes --//
+function MostrarConsola(msg , id){
+    console.log("**********************************".white)
+    console.log("mensaje completo: ", msg)
+    console.log("Mensaje recibido: ".magenta)
+    console.log("origin id: ".red + id.yellow)
+    console.log("origin name: ".red + msg[1].yellow)
+    console.log("Destination id: ".green + msg[0].yellow)
+    console.log("Destination name: ".green + msg[1].yellow)
+    if (msg[0] == "general"){
+        console.log("Message content: ".blue + msg[2].yellow)
+    }else{
+        console.log("Message content: ".blue + "CHAT PRIVADO".red)
+    }
+    console.log("**********************************".white)
+  
+  }
+```
+***
+## Licencias
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+***
