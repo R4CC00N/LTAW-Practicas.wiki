@@ -60,7 +60,98 @@ Las mejoras estéticas se mantendrán en la siguiente practica y es posible que 
 ## Manual de usuario.
 
 1.- Instalación de Node.js
-2.- Descargar archivos de P1 del repositorio 
+
+2.- Descargar archivos de P1 de este repositorio 
+
 3.- Abrir el terminal y localizar el lugar donde se ha descargado el archivo P1
+
 4.- Ejecutar la tienda con el comando ``` node tienda.js ```
+
 5.- Conectarse al servidor de la tienda con la IP del ordenador servidor y el puerto en la URL de la siguiente forma ``` http://localhost:9090```
+
+
+## Documentación técnica.
+
+### Front-end
+
+La parte de front cuenta con la pagina principal llamada ```main.html```, esta pagina es la principal que será llamada como recurso raíz. Esta pagina principal llamara a los recursos como imágenes, hoja de estilos, códigos de JavaScript y demás.
+
+Las paginas de las categorías en las que se dividen los productos son:
+
+  * monitores.html
+  * laptops.html
+  * perofericos.html
+
+En estas paginas se solicitara el archivo de ```carrusel.js``` encargado de las animaciones y funciones para las paginas de productos. Carrusel.js tomara los archivos que estén en las etiqueta anidadas carousel > list > item haciendo que todos los objetos dentro de esto efectúen el efecto carrusel.
+
+### Back-end 
+
+Para la creación del servidor con Node.js usaremos el puerto 9090, cuyo código estará situado en el archivo ```tienda.js``` el cual cuenta con funciones para el funcionamiento del servidor
+
+
+Para la respuesta favorable usamos esta funcion
+``` javascript
+function ok200(res,data,tipo){
+
+  res.writeHead(200, {'Content-Type': tipo});
+  console.log("Peticion Recibida, 200 OK");
+  res.write(data);
+  res.end();
+
+};
+```
+
+Para la creacion de la URL usaremos lo siguiente 
+
+
+``` javascript
+//Construir objeto url con la url de la solicitud
+function info(req){
+  
+  let url = req.url==='/'?'/main.html':req.url;
+  const resource = path.join(__dirname,url);
+  
+  return resource;
+}
+```
+
+
+finalmete para la funcionalidad basica de la tienda tenemos el siguiente bloque de codigo 
+
+
+``` javascript
+ //Lectura sincrona
+      fs.readFile(direccion, function(err,data) {
+        //Fichero no encontrado
+        if (err){
+          //Lanza error
+          console.log("Error!!")
+          console.log(err.message);
+          
+          res.write(pag_404);
+          res.end();
+  
+        }else{
+  
+          ok200(res,data,tipo);
+        }     
+      });
+```
+
+
+Como adicional tenemos una funcion para la lectura del directorio y el acceso a partir de la url "/ls"
+
+
+
+``` javascript
+// FUNCION PARA LS
+function DirectoryLs(){
+    // para LS
+    const files = fs.readdirSync('./');
+    ordFiles = '<p> DIRECTORIO </p>';
+    for (var i=0; i<files.length;i++){
+      ordFiles+='<p> * '+files[i]+'</p>'
+    }
+    return ordFiles
+}
+```
