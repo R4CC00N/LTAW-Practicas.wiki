@@ -38,7 +38,7 @@ Las mejoras estéticas se mantendrán en la siguiente practica y es posible que 
 * También consta de un "header" simple en donde están los botones de Home, Contacto e info, en donde contacto e info se enlaza a la pagina de error para probar.
 
 
-* Mejoras del Back-End.
+### Mejoras Back-End
 
    * se añadió la puerta de entrada con "/ls".
 ![](https://github.com/R4CC00N/LTAW-Practicas/blob/main/P1/wiki/lsDir.gif)
